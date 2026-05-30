@@ -1,0 +1,20 @@
+{
+  "hostname": "restic-buddy",
+  "state_dir": "./state/tsnet",
+  "data_dir": "./data",
+  "listen_addr": ":8000",
+  "serve": {
+    "enabled": true,
+    "hostname": "restic-buddy",
+    "https_port": 443
+  },
+  "default_quota": "100GiB",
+  "append_only": true,
+  "allow_unknown_users": true,
+  "allow_repository_delete": false,
+  "users": {
+    "friend@example.com": {
+      "quota": "500GiB"
+    }
+  }
+}

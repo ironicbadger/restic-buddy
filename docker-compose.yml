@@ -1,0 +1,20 @@
+services:
+  ts-restic-buddy:
+    build: .
+    image: ts-restic-buddy:local
+    restart: unless-stopped
+    environment:
+      TS_AUTHKEY: ${TS_AUTHKEY:-}
+    volumes:
+      - type: bind
+        source: ./config.docker.json
+        target: /etc/ts-restic-buddy/config.json
+        read_only: true
+        bind:
+          create_host_path: false
+      - ts-restic-buddy-state:/var/lib/ts-restic-buddy/state
+      - ts-restic-buddy-data:/var/lib/ts-restic-buddy/data
+
+volumes:
+  ts-restic-buddy-state:
+  ts-restic-buddy-data:

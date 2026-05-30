@@ -1,0 +1,20 @@
+{
+  "hostname": "restic-buddy",
+  "state_dir": "/var/lib/ts-restic-buddy/state",
+  "data_dir": "/var/lib/ts-restic-buddy/data",
+  "listen_addr": ":8000",
+  "serve": {
+    "enabled": true,
+    "hostname": "restic-buddy",
+    "https_port": 443
+  },
+  "default_quota": "100GiB",
+  "append_only": true,
+  "allow_unknown_users": false,
+  "allow_repository_delete": false,
+  "users": {
+    "friend@example.com": {
+      "quota": "500GiB"
+    }
+  }
+}

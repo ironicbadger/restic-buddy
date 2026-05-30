@@ -1,0 +1,11 @@
+config.json
+config.docker.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+data/
+state/
+/ts-restic-buddy

@@ -1,0 +1,15 @@
+.git
+.gitignore
+data/
+state/
+config.json
+config.docker.json
+.env
+.env.*
+*.pem
+*.key
+*.p12
+/ts-restic-buddy
+*.test
+*.log
+.DS_Store
